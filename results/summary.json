@@ -1,0 +1,234 @@
+{
+  "n_raw": 66718,
+  "n_valid_alphabet": 66315,
+  "n_analysis": 18408,
+  "n_reviewed": 2601,
+  "n_unique_exact": 16426,
+  "n_families": 12141,
+  "n_representatives": 12141,
+  "reduction_pct": 34.044980443285525,
+  "exact_dup_rows": 1982,
+  "exact_dup_pct": 10.767057800956106,
+  "n_multi_entries": 8574,
+  "multi_entry_pct": 46.577574967405475,
+  "n_multi_families": 2307,
+  "max_family_size": 127,
+  "mean_family_size": 6.573446327683616,
+  "reviewed_multi_pct": 36.90888119953864,
+  "unreviewed_multi_pct": 48.16853292844942,
+  "reviewed_mean_family": 1.1575230852797393,
+  "unreviewed_mean_family": 1.5802912621359224,
+  "len_mean_all": 71.31681877444589,
+  "len_median_all": 73.0,
+  "len_mean_rep": 70.62548389753726,
+  "top1pct_families_entry_share": 12.385919165580182,
+  "top5pct_families_entry_share": 25.440026075619297,
+  "top10pct_families_entry_share": 34.71316818774446,
+  "single_family_pct": 80.99827032369656,
+  "top_families": [
+    {
+      "family": "A0A087RKI6",
+      "size": 127,
+      "taxa": 126,
+      "length": 59.0,
+      "dom": "Eukaryota",
+      "sample": "Geospiza fortis (Medium ground-finch)"
+    },
+    {
+      "family": "A0A087RKH9",
+      "size": 109,
+      "taxa": 108,
+      "length": 60.0,
+      "dom": "Eukaryota",
+      "sample": "Anhinga rufa (African darter)"
+    },
+    {
+      "family": "A0A091F7X7",
+      "size": 94,
+      "taxa": 92,
+      "length": 62.0,
+      "dom": "Eukaryota",
+      "sample": "Corvus brachyrhynchos (American crow)"
+    },
+    {
+      "family": "A6MAY6",
+      "size": 85,
+      "taxa": 4,
+      "length": 66.0,
+      "dom": "Eukaryota",
+      "sample": "Odorrana grahami (Yunnanfu frog) (Rana grahami)"
+    },
+    {
+      "family": "A0A091EKI4",
+      "size": 76,
+      "taxa": 74,
+      "length": 64.0,
+      "dom": "Eukaryota",
+      "sample": "Corvus moneduloides (New Caledonian crow)"
+    }
+  ],
+  "nmi_phylum": 0.08604052022263334,
+  "nmi_domain": 0.03822112851854297,
+  "chi2": 2313.6891963662256,
+  "chi2_df": 16,
+  "chi2_p": 0.0,
+  "cramers_v": 0.30868127253062927,
+  "nmi_null_mean": 0.0025457509727805604,
+  "nmi_null_max": 0.0037845458995276046,
+  "nmi_perm_p": 0.001996007984031936,
+  "phylum_residuals": {
+    "C1": {
+      "Actinomycetota": -2.6998496955519298,
+      "Arthropoda": 28.13516796563127,
+      "Ascomycota": 0.6816765585436693,
+      "Bacillota": 10.810696492316874,
+      "Chordata": -3.889224952052916,
+      "Mollusca": -1.4141364250880546,
+      "Other": -2.9670498956869054,
+      "Pseudomonadota": -0.6993760156462706,
+      "Streptophyta": -16.481781568546843
+    },
+    "C2": {
+      "Actinomycetota": -7.239987968612326,
+      "Arthropoda": -12.712792336352377,
+      "Ascomycota": -8.756973352902532,
+      "Bacillota": -12.840309244499087,
+      "Chordata": 10.193525753048426,
+      "Mollusca": -0.8328252305350633,
+      "Other": -3.3206198543705443,
+      "Pseudomonadota": -5.17340008494483,
+      "Streptophyta": 5.54725973497652
+    },
+    "C3": {
+      "Actinomycetota": 9.821857646028398,
+      "Arthropoda": 1.2648458434805225,
+      "Ascomycota": 9.961011003613015,
+      "Bacillota": 9.836423605952342,
+      "Chordata": -10.090202009543516,
+      "Mollusca": 1.6662836907023975,
+      "Other": 5.34517401048825,
+      "Pseudomonadota": 6.420460542503377,
+      "Streptophyta": 1.4921641949325066
+    }
+  },
+  "cv": {
+    "random": {
+      "auc_oof": 0.9512838883307292,
+      "auc_mean": 0.9514689838272503,
+      "auc_sd": 0.008196988710994231,
+      "acc_mean": 0.8943243839429135,
+      "acc_sd": 0.001828174781857047,
+      "f1": 0.4787976382179281
+    },
+    "group": {
+      "auc_oof": 0.9497093479715184,
+      "auc_mean": 0.94993171339515,
+      "auc_sd": 0.006246144763645006,
+      "acc_mean": 0.8927468040535039,
+      "acc_sd": 0.007238532074641203,
+      "f1": 0.4745401226339643
+    },
+    "auc_gap": 0.0015745403592107854,
+    "acc_gap": 0.0015775798894095416
+  },
+  "k_results": [
+    {
+      "k": 2,
+      "silhouette": 0.2253
+    },
+    {
+      "k": 3,
+      "silhouette": 0.2404
+    },
+    {
+      "k": 4,
+      "silhouette": 0.1998
+    },
+    {
+      "k": 5,
+      "silhouette": 0.1737
+    },
+    {
+      "k": 6,
+      "silhouette": 0.1946
+    },
+    {
+      "k": 7,
+      "silhouette": 0.1439
+    },
+    {
+      "k": 8,
+      "silhouette": 0.1843
+    },
+    {
+      "k": 9,
+      "silhouette": 0.1629
+    },
+    {
+      "k": 10,
+      "silhouette": 0.1763
+    },
+    {
+      "k": 11,
+      "silhouette": 0.1719
+    },
+    {
+      "k": 12,
+      "silhouette": 0.1793
+    }
+  ],
+  "evr": [
+    0.13709121378995978,
+    0.10437264186275648,
+    0.07720406112633907,
+    0.07019276514626217,
+    0.056982471821221965,
+    0.051931968387005215,
+    0.050987794121816955,
+    0.04663411554354128,
+    0.042741511102105015,
+    0.040718022041997766
+  ],
+  "evr_top2": 0.24146385565271627,
+  "evr_top10": 0.6788565649430057,
+  "lsh_candidates": 603283,
+  "lsh_verified_pairs": 17880,
+  "robustness": [
+    {
+      "task": "来源域 · 逻辑回归",
+      "random": 0.9513,
+      "group": 0.9497,
+      "diff": 0.0016
+    },
+    {
+      "task": "来源域 · kNN(k=15)",
+      "random": 0.9738,
+      "group": 0.9753,
+      "diff": -0.0015
+    },
+    {
+      "task": "来源域 · 随机森林",
+      "random": 0.9931,
+      "group": 0.9924,
+      "diff": 0.0007
+    },
+    {
+      "task": "审阅状态 · 逻辑回归",
+      "random": 0.8024,
+      "group": 0.7992,
+      "diff": 0.0032
+    },
+    {
+      "task": "审阅状态 · kNN(k=15)",
+      "random": 0.8545,
+      "group": 0.8572,
+      "diff": -0.0027
+    },
+    {
+      "task": "前六门类 · 逻辑回归",
+      "random": 0.9271,
+      "group": 0.9262,
+      "diff": 0.0009
+    }
+  ]
+}

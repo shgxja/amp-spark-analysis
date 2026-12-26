@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/
+download.log
+jdk17/
+figures/*.png
+.pytest_cache/
